@@ -1,4 +1,4 @@
 interface:
   display_name: "COR3 Pillar"
-  short_description: "用 Relay 接续市场单轮，核实游戏结果后推进剧情、日常与远征"
-  default_prompt: "使用 $cor3-pillar，先核对本号与 Relay 队列，沿用已授权的预算和开关；已有单轮只跟进结果，空闲后继续剧情，保留游戏页并更新交接。"
+  short_description: "接续主线、支线、Echoes 与 Wings，将各号推进至 The Pillar"
+  default_prompt: "使用 $cor3-pillar 把本组账号推进至 The Pillar，办完当前可做的主线和支线，并按游戏回执交接。"

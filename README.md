@@ -1,11 +1,11 @@
 # COR3 Pillar Skill
 
-给已登录 COR3 账号的推进手册。先看当前账号的 Relay 在做什么，已有市场单轮就等它收尾；核实任务结果后，接着跑剧情、DAILY OPS、Echoes 和可做的远征。
+给负责执行的聊天使用的 COR3 账号推进技能。目标是把各号推进到 The Pillar。沿各号原进度推进主线、支线、Echoes 和 Wings of Mars，按需使用 Relay 的市场、配装和远征功能，并以游戏回执验收。
 
 ## 开始使用
 
 1. 准备一个能操作浏览器的 Agent，你自己先登录好 [COR3](https://cor3.gg/)。
-2. 使用 Chrome 或 Edge 时，安装对应的 [COR3 Relay 2.2.1](https://github.com/RedeatI/cor3-relay/releases/tag/v2.2.1-relay)。在游戏页左下角的 C3 查看任务、配装、远征和状态。已有授权和开关继续沿用。
+2. 使用 Chrome 或 Edge 时，安装对应的 [COR3 Relay](https://github.com/RedeatI/cor3-relay/releases)。在游戏页左下角的 C3 查看任务、配装、远征和状态。已有授权和开关继续沿用。
 3. 优先使用当前游戏页。确需操作工具栏或原生窗口时，可使用已获授权的 [agent-desktop](https://agent-browser.dev/desktop)。仅允许后台操作时，应先核实工具能保持前台窗口不变。
 4. 把仓库里的 `cor3-pillar` 文件夹放进 Agent 的 skills 目录，或者让支持从 GitHub 安装的 Codex 直接执行：
 
@@ -15,13 +15,20 @@
 
 开跑时可以直接把下面这段话发给 Agent：
 
-> 使用 $cor3-pillar，只接手分给这个聊天的账号。先看当前页的账号、C3 队列和限时小游戏。已有市场单轮就跟进结果；我授权手动跑一轮时只启动一次。沿用原预算、任务类型和开关。空闲后继续主线、DAILY OPS 和 Echoes，核实到账并更新总览。保留游戏页，按已有续办约定安排下一轮。
+> 使用 $cor3-pillar 把本组账号推进至 The Pillar。接续原页正在做的事，办完当前能做的主线、支线、Echoes 和 Wings。等待期间换分支，收尾根据游戏回执更新各号总览和续办。
 
 要不要自动续办、先接未知任务、花钱买配装或开插件开关，全按你自己的授权来。不用 Codex 的 Agent 直接读 [SKILL.md](cor3-pillar/SKILL.md) 就行，按它自己的浏览器和定时接口去跑；这个 skill 本身是一份纯文本操作手册，需搭配外部 Agent 运行。
 
 ## 版本历史
 
 版本号对应仓库里的 Git 标签，日期为该版首次提交的北京时间。
+
+### [v1.5.0](https://github.com/RedeatI/cor3-pillar-skill/tree/v1.5.0) · 2026-12-02 · 实战推进与验收
+
+- 从原账号和实时队列接手，按游戏的等级说明逐项验收到 The Pillar。一个账号达标后，同组其他账号继续。
+- 补入 November 从新闻、James 对话到碎片发放的实测，以及 December 包裹、Wings 首航和剧情投递的接续办法。
+- 分别核对自动佣兵远征和个人无人机的设置、在途、归档、支付与领取。维修到时仍显示旧耐久时，按实际回执判断是否恢复。
+- 补充市场个别页签显示旧数据、后台小视口隐藏身份、点击超时与批次明细不一致的复核方法。
 
 ### [v1.4.0](https://github.com/RedeatI/cor3-pillar-skill/tree/v1.4.0) · 2026-11-09 · Echoes 每日双线
 
@@ -57,7 +64,7 @@
 ## 最近整理 · 2026-11-24
 
 - HOME 远征 Reliability 5.0 已有一次实际联系 Veran 的佐证，其他专家仍以各自卡片和对话为准。
-- 总览按游戏周期记录 DAILY OPS，Wings of Mars 分阶段单列；桌面点击超时先查游戏界面，别按超时直接重试。
+- 交接按游戏周期记录 DAILY OPS，Wings of Mars 分阶段单列。桌面点击超时先回读游戏界面，再判断是否需要重试。
 
 ### 2026-11-18
 
@@ -80,6 +87,8 @@
 - [近期实测经验](cor3-pillar/references/lessons.md)
 - [黑市入口、REP 刷级与各市场解锁](cor3-pillar/references/market-reputation.md)
 - [Echoes of Planetside 路线、每日双线与碎片核对](cor3-pillar/references/echoes.md)
+- [Echoes 与 Wings 的剧情回执](cor3-pillar/references/story-checkpoints.md)
+- [Relay 批次、异常与实战验收](cor3-pillar/references/relay-workflow.md)
 - [实战踩坑汇总：配装、路线、远征与界面](cor3-pillar/references/field-notes.md)
 - [后台控制与界面卡顿排查](cor3-pillar/references/background-control.md)
 - [共享实战知识库约定](cor3-pillar/references/knowledge-base.md)
