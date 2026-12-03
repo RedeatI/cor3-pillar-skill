@@ -24,3 +24,9 @@
 | 已注册，Chris 要求首航 | 经 Relay 启动后查在途航次。返航后在 Expeditions → Archive of raids → Drone 查结案与战利品，再查邮箱领取、Chris 回应和 Quests。 | 用在途、结案和领取各自的回执逐项验收。即使已成功返航，剧情仍可能显示 97%。 |
 | Wings 97%，首航和 Chris 收尾已确认 | 主动打开 Messenger 的 Aurana 会话。即使会话列表仍显示旧末句，进入后也可能出现无人机已可运行的汇报和下一项预设回复。按本号可见对白接完，再重读 Quests。 | 两个账号在接完 Aurana 后实见 Wings of Mars DONE，随后出现 Line to the Ground。任务板画面未更新时，切换 Hints → Quests 回读。 |
 | Line to the Ground 的通讯装置已领取 | 查原生剧情目的地和实际派遣报价。需要保留电量时，按[剧情航次的电量安排](equipment-expeditions.md#剧情航次的电量安排)处理普通自动派遣。 | 领到装置后，以在途记录中的目的地和 Deliver Communication Device 验收发出。任务板随后还有独立的结案回执。 |
+
+## Fragile Deal 的 CEDRT 规程
+
+1. **选图和下载。** 先查本号游戏文件列表。尚未取得规程时，从已有访问的 RM7-W3L2 打开游戏浏览器内的 `cedrt-m7exp.hub.corie`，进入远征指南并点 Download。由原线程核对本号题目与格子，再通过游戏界面提交。发射塔图中第 3 行第 2 格曾单选通过，另一账号对相同场景单选该格也实测失败。旧选格只作线索，当次结果以本号回执为准。失败后按游戏冷却续办，期间推进其他分支。
+2. **核对后交给 Chuck。** 确认本号下载完成、游戏文件列表出现 `CEDRT_MARS-EXPEDITIONS_EMERPROTOCOL_V14.3.RAR`，实测任务由 57% 到 64%。从已可用的 RM7EG 打开 4D4RKJUMP3RS，接 Chuck 关于应急规程的回复，在游戏文件选择器附上本号 RAR，再接完挖泥船和客户的对白。
+3. **取坐标并交付。** 去信使接 Ozren 的新对白。实测 `ACAEV_429_(1).txt` 自动进入桌面。打开核对内容是火星应急储备库坐标，回 Chuck 附上本号 TXT 并接到他答应联系挖泥船。任务板可能保留旧百分比，切换 Hints → Quests 回读。实测两号到 86%，此时接续条件是 Chuck 的新消息。等待时继续其他可做的剧情。
