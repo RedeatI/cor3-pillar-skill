@@ -28,7 +28,7 @@ description: 供 COR3 账号推进聊天使用。接续已登录账号的主线�
 
 按钮按下后送达不明，先核对任务、库存、余额或对话。界面更新后重新定位到本号可见卡片。修故障要从原入口复验一次，再观察后续动作能否接上、是否重复提交。若证据指向插件，给维护者留下实际加载版本、发生时间、操作和游戏回执；原线程继续能做的工作。权限或登录需要用户时，说明具体缺什么。
 
-遇到图片验证码时，按[图片验证交接](references/background-control.md#图片验证交接)保留本号原页，交给用户完成验证。收到完成通知后核对回执，从原步骤继续。
+剧情谜题按本号现有流程推进。看到明确的人机验证或账号验证提示时，按[图片验证交接](references/background-control.md#图片验证交接)复核原页和可用入口。需要用户接手的卡点合并交接一次，再继续同号或同组其他可办事项。
 
 按问题取用[常见卡点](references/known-blockers.md)、[ACT 3 排障](references/act3-troubleshooting.md)、[实战对照](references/lessons.md)或[后台界面易错点](references/agent-desktop-pitfalls.md)。
 
