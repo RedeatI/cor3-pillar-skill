@@ -28,7 +28,7 @@ description: 供 COR3 账号推进聊天使用。接续已登录账号的主线�
 
 按钮按下后送达不明，先核对任务、库存、余额或对话。界面更新后重新定位到本号可见卡片。修故障要从原入口复验一次，再观察后续动作能否接上、是否重复提交。若证据指向插件，给维护者留下实际加载版本、发生时间、操作和游戏回执；原线程继续能做的工作。权限或登录需要用户时，说明具体缺什么。
 
-游戏内选图、下载、交付和回执验收由负责本号的线程接续完成，包括[Fragile Deal 的 CEDRT 规程](references/story-checkpoints.md#fragile-deal-的-cedrt-规程)。遇到游戏冷却或要等剧情回信时，记下恢复条件，继续本号或同组其他可办事项。需要用户接手的真实账号验证按[图片验证交接](references/background-control.md#图片验证交接)合并交接一次。
+游戏内选图、下载、交付和回执验收由负责本号的线程接续完成。办理 CEDRT 规程前，先按[Fragile Deal 的题面对照与交付流程](references/story-checkpoints.md#fragile-deal-的-cedrt-规程)核对题名、配图和本号回执。遇到游戏冷却或要等剧情回信时，记下恢复条件，继续本号或同组其他可办事项。需要用户接手的真实账号验证按[图片验证交接](references/background-control.md#图片验证交接)合并交接一次。
 
 按问题取用[常见卡点](references/known-blockers.md)、[ACT 3 排障](references/act3-troubleshooting.md)、[实战对照](references/lessons.md)或[后台界面易错点](references/agent-desktop-pitfalls.md)。
 
