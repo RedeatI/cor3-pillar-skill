@@ -35,11 +35,11 @@ If you play in Chrome or Edge, you can install [COR3 Relay](https://github.com/R
 
 ## Guides and progress notes
 
-The detailed guides and templates below are in Simplified Chinese.
+Start with the [English field guide](cor3-pillar/references/quick-start.en.md). The detailed guides below are in Simplified Chinese. Codex can explain the relevant steps in your language and keep the button names as they appear in your game.
 
 - **Progression** · [Session workflow](cor3-pillar/SKILL.md) · [Market access and reputation](cor3-pillar/references/market-reputation.md) · [Loadouts and expeditions](cor3-pillar/references/equipment-expeditions.md) · [Act 3](cor3-pillar/references/act3-troubleshooting.md)
 - **Troubleshooting** · [Common blockers](cor3-pillar/references/known-blockers.md) · [Background controls](cor3-pillar/references/background-control.md) · [Desktop controls](cor3-pillar/references/agent-desktop-pitfalls.md) · [Worked examples](cor3-pillar/references/lessons.md) · [Field notes](cor3-pillar/references/field-notes.md)
-- **Handoffs** · [Resume a session](cor3-pillar/references/handoff-and-resume.md) · [Share findings](cor3-pillar/references/knowledge-base.md) · [Session template](cor3-pillar/templates/session.md) · [Issue template](cor3-pillar/templates/problem.md)
+- **Handoffs** · [Resume a session](cor3-pillar/references/handoff-and-resume.md) · [Share findings](cor3-pillar/references/knowledge-base.md) · [Session template](cor3-pillar/templates/session.en.md) · [Issue template](cor3-pillar/templates/problem.en.md)
 
 Copy the templates into your workspace. Record the last action you completed, what changed in the game and what to try next. Keep account details local. When sharing a solution, include the conditions and steps another player can reproduce.
 

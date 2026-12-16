@@ -35,6 +35,8 @@
 
 ## 查攻略和接手记录
 
+Codex 会沿用你的对话语言，按钮名按游戏画面显示。已有的进度表继续用原来的格式。需要和英文使用者交接时，可以参考[英文上手指南](cor3-pillar/references/quick-start.en.md)、[英文会话模板](cor3-pillar/templates/session.en.md)和[英文问题模板](cor3-pillar/templates/problem.en.md)。
+
 - **接着玩** · [推进流程](cor3-pillar/SKILL.md) · [市场解锁和声望](cor3-pillar/references/market-reputation.md) · [配装与远征](cor3-pillar/references/equipment-expeditions.md) · [ACT 3](cor3-pillar/references/act3-troubleshooting.md)
 - **排查卡点** · [常见问题](cor3-pillar/references/known-blockers.md) · [后台控制](cor3-pillar/references/background-control.md) · [桌面操作](cor3-pillar/references/agent-desktop-pitfalls.md) · [实测案例](cor3-pillar/references/lessons.md) · [现场笔记](cor3-pillar/references/field-notes.md)
 - **交接进度** · [交接与续办](cor3-pillar/references/handoff-and-resume.md) · [共享经验](cor3-pillar/references/knowledge-base.md) · [会话模板](cor3-pillar/templates/session.md) · [问题模板](cor3-pillar/templates/problem.md)

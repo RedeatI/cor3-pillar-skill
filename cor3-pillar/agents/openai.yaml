@@ -1,4 +1,4 @@
 interface:
   display_name: "COR3 Pillar"
-  short_description: "接续主线、支线、Echoes 与 Wings，将各号推进至 The Pillar"
-  default_prompt: "使用 $cor3-pillar 把本组账号推进至 The Pillar，办完当前可做的主线和支线，并按游戏回执交接。"
+  short_description: "COR3 quests, expeditions and progress · 剧情、远征与进度交接"
+  default_prompt: "Use $cor3-pillar to continue toward The Pillar and summarize progress in our conversation language. 接着推进负责的账号，沿用对话语言说明进展和下一步。"

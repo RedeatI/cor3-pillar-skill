@@ -1,9 +1,21 @@
 ---
 name: cor3-pillar
-description: 接着推进已登录的 COR3 账号，目标是 The Pillar。适合处理主线、支线、Echoes、Wings of Mars、市场和远征，也可用来排查 Relay 卡点、核对进度或交接账号任务。
+description: 接续 COR3 主支线、Echoes、Wings of Mars、市场与远征，排查 Relay 卡点并交接进度。Use for COR3 progression toward The Pillar, quest and expedition troubleshooting, progress reviews and account handoffs.
 ---
 
 # COR3 Pillar
+
+[English field guide](references/quick-start.en.md) · [English session notes](templates/session.en.md) · [English issue notes](templates/problem.en.md)
+
+Reply in the language the user requests or normally uses in this conversation. Read the relevant Chinese reference when needed and explain the next action in the user's language. Keep the labels seen on screen so the user can find them.
+
+## 语言与记录
+
+- 用户指定了语言就按指定语言回答，其他时候沿用对话语言。游戏菜单、英文任务名、粘贴的日志、技能启动词和仓库首页都不改变对话语言。切换回复语言时，游戏设置保持原样。
+- 说清楚下一步点哪里。英文界面配中文对话时，可以说“打开任务里的 **In progress**（执行中），看当前委托从几点开始”。按钮、文件名、任务名、错误码和数量照抄原页，解释用对方熟悉的语言。攻略与画面文字有差异时，先核对当前页的位置、用途和状态。
+- 接手续写已有总览和知识库时，沿用原语言、字段、状态值、编号和时区，直接更新原记录。换语言汇报时，翻译给用户看的部分。新建私人记录可用[中文会话](templates/session.md)、[中文问题](templates/problem.md)或上方英文模板。其他语言可翻译说明文字，保留共享索引使用的字段和状态值。
+
+## 本轮目标
 
 接手一个账号，先找上次做完的最后一件事。快到期的任务、付过钱的订单和待领的奖励优先处理，再找能解锁剧情或突破等级门槛的分支。等回信或倒计时时，继续本号其他任务，或照分工去看同组其他账号。
 
