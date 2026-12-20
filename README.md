@@ -49,4 +49,4 @@ Copy the templates into your workspace. Record the last action you completed, wh
 - [COR3 Relay](https://github.com/RedeatI/cor3-relay)
 - [agent-desktop](https://agent-browser.dev/desktop) · [Windows support](https://agent-browser.dev/desktop/platforms/windows)
 
-The original text is available under the [MIT license](LICENSE).
+The original text is available under the [MITNC-1.0](LICENSE).

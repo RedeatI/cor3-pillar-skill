@@ -49,4 +49,4 @@ Codex 会沿用你的对话语言，按钮名按游戏画面显示。已有的�
 - [COR3 Relay](https://github.com/RedeatI/cor3-relay)
 - [agent-desktop](https://agent-browser.dev/desktop) · [Windows 支持范围](https://agent-browser.dev/desktop/platforms/windows)
 
-原创文字采用 [MIT 许可证](LICENSE)。
+原创文字采用 [MITNC-1.0](LICENSE)。
